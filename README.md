@@ -16,6 +16,10 @@ The TFT is part code ER-TFT2.25-1 from BuyDisplay. It contains a ST7789P3 displa
 
 ![1.00](front-pcb/front-pcb-schematic.png)
 
+# PCB Files
+
+[Click here to download the PCB Files for sending to a PCB manufacturer](https://raw.githubusercontent.com/shabaz123/display_284x76/blob/main/front-pcb/export-gerbers-front-pcb-tft-rev1.zip)
+
 # Pinout
 
 Both the 20-way DIL header and the 20-way FFC connector have the same pinout:
