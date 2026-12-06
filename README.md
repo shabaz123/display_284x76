@@ -20,7 +20,7 @@ The TFT is part code ER-TFT2.25-1 from BuyDisplay. It contains a ST7789P3 displa
 
 [Click here to download the PCB Files for sending to a PCB manufacturer](https://raw.githubusercontent.com/shabaz123/display_284x76/main/front-pcb/export-gerbers-front-pcb-tft-rev1.zip)
 
-If you're using a Hammond 1593W enclosure, then you may also want a PCB that contains a window for the TFT and holes for the buttons. [Click here for the external panel files for sending to a PCB manufacturer](https://raw.githubusercontent.com/shabaz123/display_284x76/main/front-panel/external_front_panel_gerbers_rev1.zip).
+If you're using a Hammond 1593W enclosure, then you may also want a PCB that contains a window for the TFT and holes for the buttons. [Click here for the external panel files for sending to a PCB manufacturer](https://raw.githubusercontent.com/shabaz123/display_284x76/main/front-panel/external_front_panel_gerbers_rev1.zip). See the **Enclosure** section below to see what this PCB looks like.
 
 # Pinout
 
