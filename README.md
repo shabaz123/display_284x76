@@ -18,7 +18,7 @@ The TFT is part code ER-TFT2.25-1 from BuyDisplay. It contains a ST7789P3 displa
 
 # PCB Files
 
-[Click here to download the PCB Files for sending to a PCB manufacturer](https://raw.githubusercontent.com/shabaz123/display_284x76/blob/main/front-pcb/export-gerbers-front-pcb-tft-rev1.zip)
+[Click here to download the PCB Files for sending to a PCB manufacturer](https://raw.githubusercontent.com/shabaz123/display_284x76/main/front-pcb/export-gerbers-front-pcb-tft-rev1.zip)
 
 # Pinout
 
